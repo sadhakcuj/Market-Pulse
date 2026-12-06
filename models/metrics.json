@@ -11,8 +11,8 @@
   ],
   "rows": 8024,
   "date_range": [
-    "2022-11-28",
-    "2026-11-25"
+    "2022-12-05",
+    "2026-12-03"
   ],
   "walk_forward": {
     "splits": 6,
@@ -26,66 +26,66 @@
   "results": {
     "logreg": {
       "folds": 6,
-      "accuracy_mean": 0.5292,
-      "accuracy_std": 0.0264,
-      "balanced_accuracy_mean": 0.5024,
-      "auc_mean": 0.4905,
-      "folds_with_auc_above_0.5": 3,
-      "pooled_accuracy": 0.5292,
-      "majority_class_rate": 0.5295,
-      "p_value_vs_majority": 0.5225,
+      "accuracy_mean": 0.5236,
+      "accuracy_std": 0.0191,
+      "balanced_accuracy_mean": 0.5005,
+      "auc_mean": 0.4897,
+      "folds_with_auc_above_0.5": 2,
+      "pooled_accuracy": 0.5236,
+      "majority_class_rate": 0.5253,
+      "p_value_vs_majority": 0.5814,
       "oos_samples": 2880,
-      "strategy_sharpe_net_of_costs": 1.715,
-      "buy_and_hold_sharpe": 1.877
+      "strategy_sharpe_net_of_costs": 1.343,
+      "buy_and_hold_sharpe": 1.609
     },
     "hist_gb": {
       "folds": 6,
-      "accuracy_mean": 0.5215,
-      "accuracy_std": 0.0137,
-      "balanced_accuracy_mean": 0.5078,
-      "auc_mean": 0.51,
+      "accuracy_mean": 0.525,
+      "accuracy_std": 0.0065,
+      "balanced_accuracy_mean": 0.5122,
+      "auc_mean": 0.5135,
       "folds_with_auc_above_0.5": 4,
-      "pooled_accuracy": 0.5215,
-      "majority_class_rate": 0.5295,
-      "p_value_vs_majority": 0.8099,
+      "pooled_accuracy": 0.525,
+      "majority_class_rate": 0.5253,
+      "p_value_vs_majority": 0.5224,
       "oos_samples": 2880,
-      "strategy_sharpe_net_of_costs": 1.553,
-      "buy_and_hold_sharpe": 1.877,
+      "strategy_sharpe_net_of_costs": 1.29,
+      "buy_and_hold_sharpe": 1.609,
       "p_value_adjusted": 1.0
     },
     "baseline_always_up": {
       "folds": 6,
-      "accuracy_mean": 0.5295,
-      "accuracy_std": 0.0264,
+      "accuracy_mean": 0.5253,
+      "accuracy_std": 0.0227,
       "balanced_accuracy_mean": 0.5,
       "auc_mean": 0.5,
       "folds_with_auc_above_0.5": 0,
-      "pooled_accuracy": 0.5295,
-      "majority_class_rate": 0.5295,
+      "pooled_accuracy": 0.5253,
+      "majority_class_rate": 0.5253,
       "p_value_vs_majority": 0.5076,
       "oos_samples": 2880,
-      "strategy_sharpe_net_of_costs": 1.875,
-      "buy_and_hold_sharpe": 1.877
+      "strategy_sharpe_net_of_costs": 1.607,
+      "buy_and_hold_sharpe": 1.609
     },
     "baseline_momentum": {
       "folds": 6,
-      "accuracy_mean": 0.4979,
-      "accuracy_std": 0.0244,
-      "balanced_accuracy_mean": 0.4946,
-      "auc_mean": 0.4946,
-      "folds_with_auc_above_0.5": 2,
-      "pooled_accuracy": 0.4979,
-      "majority_class_rate": 0.5295,
-      "p_value_vs_majority": 0.9997,
+      "accuracy_mean": 0.4983,
+      "accuracy_std": 0.0287,
+      "balanced_accuracy_mean": 0.496,
+      "auc_mean": 0.496,
+      "folds_with_auc_above_0.5": 3,
+      "pooled_accuracy": 0.4983,
+      "majority_class_rate": 0.5253,
+      "p_value_vs_majority": 0.9983,
       "oos_samples": 2880,
-      "strategy_sharpe_net_of_costs": 0.415,
-      "buy_and_hold_sharpe": 1.877
+      "strategy_sharpe_net_of_costs": 0.234,
+      "buy_and_hold_sharpe": 1.609
     }
   },
   "environment": {
     "python": "3.13.18",
     "scikit_learn": "1.9.1"
   },
-  "trained_at": "2026-11-29T11:42:06.913284+00:00",
+  "trained_at": "2026-12-06T11:36:57.842099+00:00",
   "disclaimer": "Research and education only. Not investment advice. Past performance does not predict future results."
 }
